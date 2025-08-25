@@ -1,0 +1,330 @@
+CRITICAL - 2025-08-12 14:50:35 --> ErrorException: Undefined variable $equipoModel
+[Method: GET, Route: equipos]
+in APPPATH\Controllers\EquipoController.php on line 10.
+ 1 APPPATH\Controllers\EquipoController.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $equipoModel', 'C:\\xampp\\htdocs\\fs2025_inventario\\ci4_inventario\\app\\Controllers\\EquipoController.php', 10)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\EquipoController->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EquipoController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-12 14:51:32 --> ErrorException: Undefined variable $EquipoModel
+[Method: GET, Route: equipos]
+in APPPATH\Controllers\EquipoController.php on line 10.
+ 1 APPPATH\Controllers\EquipoController.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $EquipoModel', 'C:\\xampp\\htdocs\\fs2025_inventario\\ci4_inventario\\app\\Controllers\\EquipoController.php', 10)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\EquipoController->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EquipoController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-12 14:51:32 --> ErrorException: Undefined variable $EquipoModel
+[Method: GET, Route: equipos]
+in APPPATH\Controllers\EquipoController.php on line 10.
+ 1 APPPATH\Controllers\EquipoController.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $EquipoModel', 'C:\\xampp\\htdocs\\fs2025_inventario\\ci4_inventario\\app\\Controllers\\EquipoController.php', 10)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\EquipoController->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EquipoController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-12 14:51:33 --> ErrorException: Undefined variable $EquipoModel
+[Method: GET, Route: equipos]
+in APPPATH\Controllers\EquipoController.php on line 10.
+ 1 APPPATH\Controllers\EquipoController.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $EquipoModel', 'C:\\xampp\\htdocs\\fs2025_inventario\\ci4_inventario\\app\\Controllers\\EquipoController.php', 10)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\EquipoController->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EquipoController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-12 14:51:33 --> ErrorException: Undefined variable $EquipoModel
+[Method: GET, Route: equipos]
+in APPPATH\Controllers\EquipoController.php on line 10.
+ 1 APPPATH\Controllers\EquipoController.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $EquipoModel', 'C:\\xampp\\htdocs\\fs2025_inventario\\ci4_inventario\\app\\Controllers\\EquipoController.php', 10)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\EquipoController->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EquipoController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-12 14:51:33 --> ErrorException: Undefined variable $EquipoModel
+[Method: GET, Route: equipos]
+in APPPATH\Controllers\EquipoController.php on line 10.
+ 1 APPPATH\Controllers\EquipoController.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $EquipoModel', 'C:\\xampp\\htdocs\\fs2025_inventario\\ci4_inventario\\app\\Controllers\\EquipoController.php', 10)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\EquipoController->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EquipoController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-12 14:51:33 --> ErrorException: Undefined variable $EquipoModel
+[Method: GET, Route: equipos]
+in APPPATH\Controllers\EquipoController.php on line 10.
+ 1 APPPATH\Controllers\EquipoController.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $EquipoModel', 'C:\\xampp\\htdocs\\fs2025_inventario\\ci4_inventario\\app\\Controllers\\EquipoController.php', 10)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\EquipoController->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EquipoController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-12 14:51:33 --> ErrorException: Undefined variable $EquipoModel
+[Method: GET, Route: equipos]
+in APPPATH\Controllers\EquipoController.php on line 10.
+ 1 APPPATH\Controllers\EquipoController.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $EquipoModel', 'C:\\xampp\\htdocs\\fs2025_inventario\\ci4_inventario\\app\\Controllers\\EquipoController.php', 10)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\EquipoController->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EquipoController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-12 14:51:34 --> ErrorException: Undefined variable $EquipoModel
+[Method: GET, Route: equipos]
+in APPPATH\Controllers\EquipoController.php on line 10.
+ 1 APPPATH\Controllers\EquipoController.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $EquipoModel', 'C:\\xampp\\htdocs\\fs2025_inventario\\ci4_inventario\\app\\Controllers\\EquipoController.php', 10)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\EquipoController->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EquipoController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-12 14:51:34 --> ErrorException: Undefined variable $EquipoModel
+[Method: GET, Route: equipos]
+in APPPATH\Controllers\EquipoController.php on line 10.
+ 1 APPPATH\Controllers\EquipoController.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $EquipoModel', 'C:\\xampp\\htdocs\\fs2025_inventario\\ci4_inventario\\app\\Controllers\\EquipoController.php', 10)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\EquipoController->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EquipoController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-12 14:51:34 --> ErrorException: Undefined variable $EquipoModel
+[Method: GET, Route: equipos]
+in APPPATH\Controllers\EquipoController.php on line 10.
+ 1 APPPATH\Controllers\EquipoController.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $EquipoModel', 'C:\\xampp\\htdocs\\fs2025_inventario\\ci4_inventario\\app\\Controllers\\EquipoController.php', 10)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\EquipoController->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EquipoController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-12 14:51:34 --> ErrorException: Undefined variable $EquipoModel
+[Method: GET, Route: equipos]
+in APPPATH\Controllers\EquipoController.php on line 10.
+ 1 APPPATH\Controllers\EquipoController.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $EquipoModel', 'C:\\xampp\\htdocs\\fs2025_inventario\\ci4_inventario\\app\\Controllers\\EquipoController.php', 10)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\EquipoController->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EquipoController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-12 14:51:34 --> ErrorException: Undefined variable $EquipoModel
+[Method: GET, Route: equipos]
+in APPPATH\Controllers\EquipoController.php on line 10.
+ 1 APPPATH\Controllers\EquipoController.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $EquipoModel', 'C:\\xampp\\htdocs\\fs2025_inventario\\ci4_inventario\\app\\Controllers\\EquipoController.php', 10)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\EquipoController->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EquipoController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-12 14:51:34 --> ErrorException: Undefined variable $EquipoModel
+[Method: GET, Route: equipos]
+in APPPATH\Controllers\EquipoController.php on line 10.
+ 1 APPPATH\Controllers\EquipoController.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $EquipoModel', 'C:\\xampp\\htdocs\\fs2025_inventario\\ci4_inventario\\app\\Controllers\\EquipoController.php', 10)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\EquipoController->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EquipoController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-12 14:51:35 --> ErrorException: Undefined variable $EquipoModel
+[Method: GET, Route: equipos]
+in APPPATH\Controllers\EquipoController.php on line 10.
+ 1 APPPATH\Controllers\EquipoController.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $EquipoModel', 'C:\\xampp\\htdocs\\fs2025_inventario\\ci4_inventario\\app\\Controllers\\EquipoController.php', 10)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\EquipoController->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EquipoController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-12 14:51:35 --> ErrorException: Undefined variable $EquipoModel
+[Method: GET, Route: equipos]
+in APPPATH\Controllers\EquipoController.php on line 10.
+ 1 APPPATH\Controllers\EquipoController.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $EquipoModel', 'C:\\xampp\\htdocs\\fs2025_inventario\\ci4_inventario\\app\\Controllers\\EquipoController.php', 10)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\EquipoController->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EquipoController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-12 14:51:59 --> ErrorException: Undefined variable $EquipoModel
+[Method: GET, Route: equipos]
+in APPPATH\Controllers\EquipoController.php on line 10.
+ 1 APPPATH\Controllers\EquipoController.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $EquipoModel', 'C:\\xampp\\htdocs\\fs2025_inventario\\ci4_inventario\\app\\Controllers\\EquipoController.php', 10)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\EquipoController->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EquipoController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-12 14:52:00 --> ErrorException: Undefined variable $EquipoModel
+[Method: GET, Route: equipos]
+in APPPATH\Controllers\EquipoController.php on line 10.
+ 1 APPPATH\Controllers\EquipoController.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $EquipoModel', 'C:\\xampp\\htdocs\\fs2025_inventario\\ci4_inventario\\app\\Controllers\\EquipoController.php', 10)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\EquipoController->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EquipoController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-12 14:53:42 --> ErrorException: Undefined variable $datos
+[Method: GET, Route: equipos]
+in APPPATH\Views\equipos.php on line 80.
+ 1 APPPATH\Views\equipos.php(80): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $datos', 'C:\\xampp\\htdocs\\fs2025_inventario\\ci4_inventario\\app\\Views\\equipos.php', 80)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\fs2025_inventario\\ci4_inventario\\app\\Views\\equipos.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('equipos', [], true)
+ 5 APPPATH\Controllers\EquipoController.php(11): view('equipos', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\EquipoController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EquipoController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-12 14:57:28 --> ErrorException: Undefined variable $datos
+[Method: GET, Route: equipos]
+in APPPATH\Views\equipos.php on line 80.
+ 1 APPPATH\Views\equipos.php(80): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $datos', 'C:\\xampp\\htdocs\\fs2025_inventario\\ci4_inventario\\app\\Views\\equipos.php', 80)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\fs2025_inventario\\ci4_inventario\\app\\Views\\equipos.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('equipos', [], true)
+ 5 APPPATH\Controllers\EquipoController.php(11): view('equipos', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\EquipoController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EquipoController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-12 14:59:28 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "form_modificar_equipo.php"
+[Method: GET, Route: buscar_equipo/2]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('form_modificar_equipo.php')
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('form_modificar_equipo', [], true)
+ 3 APPPATH\Controllers\EquipoController.php(45): view('form_modificar_equipo', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\EquipoController->buscar('2')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EquipoController))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-12 15:23:28 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "form_modificar_equipo.php"
+[Method: GET, Route: buscar_equipo/2]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('form_modificar_equipo.php')
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('form_modificar_equipo', [], true)
+ 3 APPPATH\Controllers\EquipoController.php(45): view('form_modificar_equipo', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\EquipoController->buscar('2')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EquipoController))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-12 15:54:03 --> ErrorException: Undefined variable $datos
+[Method: GET, Route: buscar_equipo/2]
+in APPPATH\Views\form_modificar_equipo.php on line 18.
+ 1 APPPATH\Views\form_modificar_equipo.php(18): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $datos', 'C:\\xampp\\htdocs\\fs2025_inventario\\ci4_inventario\\app\\Views\\form_modificar_equipo.php', 18)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\fs2025_inventario\\ci4_inventario\\app\\Views\\form_modificar_equipo.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('form_modificar_equipo', [], true)
+ 5 APPPATH\Controllers\EquipoController.php(45): view('form_modificar_equipo', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\EquipoController->buscar('2')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EquipoController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-12 15:56:21 --> ErrorException: Undefined variable $datos
+[Method: GET, Route: buscar_equipo/2]
+in APPPATH\Views\form_modificar_equipo.php on line 16.
+ 1 APPPATH\Views\form_modificar_equipo.php(16): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $datos', 'C:\\xampp\\htdocs\\fs2025_inventario\\ci4_inventario\\app\\Views\\form_modificar_equipo.php', 16)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\fs2025_inventario\\ci4_inventario\\app\\Views\\form_modificar_equipo.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('form_modificar_equipo', [], true)
+ 5 APPPATH\Controllers\EquipoController.php(45): view('form_modificar_equipo', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\EquipoController->buscar('2')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EquipoController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-12 15:56:22 --> ErrorException: Undefined variable $datos
+[Method: GET, Route: buscar_equipo/2]
+in APPPATH\Views\form_modificar_equipo.php on line 16.
+ 1 APPPATH\Views\form_modificar_equipo.php(16): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $datos', 'C:\\xampp\\htdocs\\fs2025_inventario\\ci4_inventario\\app\\Views\\form_modificar_equipo.php', 16)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\fs2025_inventario\\ci4_inventario\\app\\Views\\form_modificar_equipo.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('form_modificar_equipo', [], true)
+ 5 APPPATH\Controllers\EquipoController.php(45): view('form_modificar_equipo', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\EquipoController->buscar('2')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EquipoController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-12 15:56:22 --> ErrorException: Undefined variable $datos
+[Method: GET, Route: buscar_equipo/2]
+in APPPATH\Views\form_modificar_equipo.php on line 16.
+ 1 APPPATH\Views\form_modificar_equipo.php(16): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $datos', 'C:\\xampp\\htdocs\\fs2025_inventario\\ci4_inventario\\app\\Views\\form_modificar_equipo.php', 16)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\fs2025_inventario\\ci4_inventario\\app\\Views\\form_modificar_equipo.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('form_modificar_equipo', [], true)
+ 5 APPPATH\Controllers\EquipoController.php(45): view('form_modificar_equipo', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\EquipoController->buscar('2')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EquipoController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-12 15:56:22 --> ErrorException: Undefined variable $datos
+[Method: GET, Route: buscar_equipo/2]
+in APPPATH\Views\form_modificar_equipo.php on line 16.
+ 1 APPPATH\Views\form_modificar_equipo.php(16): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $datos', 'C:\\xampp\\htdocs\\fs2025_inventario\\ci4_inventario\\app\\Views\\form_modificar_equipo.php', 16)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\fs2025_inventario\\ci4_inventario\\app\\Views\\form_modificar_equipo.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('form_modificar_equipo', [], true)
+ 5 APPPATH\Controllers\EquipoController.php(45): view('form_modificar_equipo', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\EquipoController->buscar('2')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EquipoController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-12 15:56:23 --> ErrorException: Undefined variable $datos
+[Method: GET, Route: buscar_equipo/2]
+in APPPATH\Views\form_modificar_equipo.php on line 16.
+ 1 APPPATH\Views\form_modificar_equipo.php(16): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $datos', 'C:\\xampp\\htdocs\\fs2025_inventario\\ci4_inventario\\app\\Views\\form_modificar_equipo.php', 16)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\fs2025_inventario\\ci4_inventario\\app\\Views\\form_modificar_equipo.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('form_modificar_equipo', [], true)
+ 5 APPPATH\Controllers\EquipoController.php(45): view('form_modificar_equipo', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\EquipoController->buscar('2')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EquipoController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-08-12 15:56:23 --> ErrorException: Undefined variable $datos
+[Method: GET, Route: buscar_equipo/2]
+in APPPATH\Views\form_modificar_equipo.php on line 16.
+ 1 APPPATH\Views\form_modificar_equipo.php(16): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $datos', 'C:\\xampp\\htdocs\\fs2025_inventario\\ci4_inventario\\app\\Views\\form_modificar_equipo.php', 16)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\fs2025_inventario\\ci4_inventario\\app\\Views\\form_modificar_equipo.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('form_modificar_equipo', [], true)
+ 5 APPPATH\Controllers\EquipoController.php(45): view('form_modificar_equipo', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\EquipoController->buscar('2')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EquipoController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
